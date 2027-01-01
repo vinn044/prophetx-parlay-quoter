@@ -1,0 +1,4 @@
+[
+  {"kind":"request","request_id":"higher-return","time":100,"stake_cents":1000,"target_return_cents":12000,"independent":true,"legs":[{"event_id":"game-a","market":"moneyline","pregame":true,"observed_at":95,"fair_probability":0.26},{"event_id":"game-b","market":"moneyline","pregame":true,"observed_at":95,"fair_probability":0.26}]},
+  {"kind":"request","request_id":"too-expensive","time":100,"stake_cents":1000,"target_return_cents":12000,"independent":true,"legs":[{"event_id":"game-a","market":"moneyline","pregame":true,"observed_at":95,"fair_probability":0.30},{"event_id":"game-b","market":"moneyline","pregame":true,"observed_at":95,"fair_probability":0.30}]}
+]

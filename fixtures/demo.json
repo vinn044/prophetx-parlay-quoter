@@ -1,0 +1,7 @@
+[
+  {"kind":"request","request_id":"demo-1","time":100,"stake_cents":500,"independent":true,"legs":[{"event_id":"game-a","market":"moneyline","pregame":true,"observed_at":95,"fair_probability":0.50},{"event_id":"game-b","market":"moneyline","pregame":true,"observed_at":95,"fair_probability":0.50}]},
+  {"kind":"filled","request_id":"demo-1"},
+  {"kind":"request","request_id":"demo-2","time":101,"stake_cents":700,"independent":true,"legs":[{"event_id":"game-a","market":"moneyline","pregame":true,"observed_at":95,"fair_probability":0.50},{"event_id":"game-c","market":"moneyline","pregame":true,"observed_at":95,"fair_probability":0.50}]},
+  {"kind":"settled","request_id":"demo-1"},
+  {"kind":"request","request_id":"demo-3","time":130,"stake_cents":500,"independent":true,"legs":[{"event_id":"game-a","market":"moneyline","pregame":true,"observed_at":95,"fair_probability":0.50},{"event_id":"game-b","market":"moneyline","pregame":true,"observed_at":95,"fair_probability":0.50}]}
+]
